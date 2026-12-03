@@ -14,11 +14,12 @@
 
 | 平台 | 文件 | 大小 |
 |---|---|---|
-| macOS（Apple Silicon / M 系列） | **月宫总台-macOS-arm64-20261130.zip** | 38 MB |
-| Windows（64 位） | **月宫总台-Windows-x64-20261130.zip** | 33 MB |
+| macOS（Apple Silicon / M 系列） | **MoonConsole-1.0-macOS-arm64.zip** | 37 MB |
+| Windows（64 位） | **MoonConsole-1.0-Windows-x64.zip** | 32 MB |
+| Chromebook（ChromeOS Linux 容器） | **MoonConsole-1.0-Chromebook.zip** | 83 MB |
 
-👉 **下载地址：进入本仓库的 [Releases](../../releases) 页面，在最新版本下下载对应 zip。**
-（安装包体积较大，不放在 git 历史里）
+👉 **下载地址：[Releases](../../releases) → 最新版本 → 选对应 zip。**
+（安装包体积较大，不放进 git 历史）
 
 > 需要系统里装有 **Microsoft Edge** 或 **Google Chrome**（二选一），安装包已内置 Node 运行时。
 
