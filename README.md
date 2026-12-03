@@ -1,8 +1,10 @@
-# 🌙 月宫总台 · Moon Console
+# 🌙 Moon Console · 月宫总台
 
-> **下载即用**。把 Gmail 与 Google Classroom 收进一页桌面应用。
+**English** · [简体中文](README.zh-CN.md) · [Español](README.es.md)
 
-**版本 1.0 · 2026-11-30** · 制作 **Yankai Wu · Xiaoyanjs** · 使用 **Cherry Studio** · 大模型 **DeepSeek V4.1F**
+> **Download & run.** Your Gmail and Google Classroom, in one desktop window.
+
+**Version 1.0 · 2026-11-30** · Made by **Yankai Wu · Xiaoyanjs** · Built with **Cherry Studio** · Model **DeepSeek V4.1F**
 
 <p align="center">
   <img src="logo.png" width="120" alt="Moon Console">
@@ -10,74 +12,83 @@
 
 ---
 
-## 下载
+## Download
 
-| 平台 | 文件 | 大小 |
+| Platform | File | Size |
 |---|---|---|
-| macOS（Apple Silicon / M 系列） | **MoonConsole-1.0-macOS-arm64.zip** | 37 MB |
-| Windows（64 位） | **MoonConsole-1.0-Windows-x64.zip** | 32 MB |
-| Chromebook（ChromeOS Linux 容器） | **MoonConsole-1.0-Chromebook.zip** | 83 MB |
+| macOS (Apple Silicon / M-series) | **MoonConsole-1.0-macOS-arm64.zip** | 37 MB |
+| Windows (64-bit) | **MoonConsole-1.0-Windows-x64.zip** | 32 MB |
+| Chromebook (ChromeOS Linux container) | **MoonConsole-1.0-Chromebook.zip** | 83 MB |
 
-👉 **下载地址：[Releases](../../releases) → 最新版本 → 选对应 zip。**
-（安装包体积较大，不放进 git 历史）
+👉 **Go to [Releases](../../releases) → latest version → download the zip for your platform.**
+(Packages are large, so they are not stored in git history.)
 
-> 需要系统里装有 **Microsoft Edge** 或 **Google Chrome**（二选一），安装包已内置 Node 运行时。
+You need **Microsoft Edge** or **Google Chrome** installed (one of them is enough). The Node runtime is bundled.
 
-## macOS 安装
+## Install
 
-1. 解压，双击 **`安装.command`**
-   - 若提示「无法验证开发者」：右键 → 打开，或到「系统设置 → 隐私与安全性」点「仍要打开」
-2. 打开「月宫总台」（会装到 `~/Applications`）
-3. 首次运行会在屏幕上弹出「允许访问日历」——用日历功能的话点**允许完全访问**
+### macOS
+1. Unzip, then run **`安装.command`** (double-click; if macOS blocks it, right-click → Open)
+2. Open “月宫总台” from `~/Applications`
+3. On first launch macOS asks for calendar access — choose **Allow Full Access** if you want the calendar module
 
-## Windows 安装
+### Windows
+1. Unzip, then double-click **`Install.bat`**
+2. Double-click the “月宫总台” shortcut on your desktop
+3. If it does not start, run **`诊断.bat`** (diagnostics) — it lists exactly what is missing
 
-1. 解压，双击 **`安装.bat`**
-2. 双击桌面「月宫总台」
-3. 若启动不顺利，双击 **`诊断.bat`**，它会列出缺什么
+### Chromebook
+```bash
+# Settings → About ChromeOS → Developers → turn on Linux development environment
+cd ~/Downloads/MoonConsole
+bash install.sh
+bash start-demo.sh      # try the UI first, no account needed
+bash start-real.sh      # connect your own account (needs: sudo apt install chromium)
+```
 
-## 第一次使用
+## First run
 
-1. 右上 **⚙ → 账号**：选浏览器（Edge / Chrome）→「登录 / 换号」→ 在弹出的窗口登**你自己的** Google
-2. **⚙ → 模型**：选一家服务商（DeepSeek / OpenAI / Claude / Gemini / 通义 / 智谱 / 硅基流动 / OpenRouter / 本地 Ollama），粘 API Key，点「测试连接」
-3. 回主界面点 ↻
+1. Top right **⚙ → Account**: pick your browser (Edge / Chrome) → **Sign in / switch** → sign in with **your own** Google account
+2. **⚙ → Model**: choose a provider (DeepSeek / OpenAI / Claude / Gemini / Qwen / Zhipu / SiliconFlow / OpenRouter / local Ollama), paste your API key, hit **Test**
+3. Back to the main view, press ↻
 
-## 能做什么
+## What it does
 
-| 模块 | 功能 |
+| Module | Features |
 |---|---|
-| 📮 邮件 | 收件箱 / 未读 / 星标 / 已发送、搜索、读信、回复转发、一键已读 |
-| 🎓 课堂 | 课程 → 课业 → 作业详情三层钻取，附件原文就地读 |
-| 📋 待办 | 未交作业分组，一键复制 |
-| 🗓 日历 | 年 / 月 / 周 / 日四档 + 日程，可把作业截止写进 Apple 日历 |
-| 💬 问答 | 独立 AI 对话，可带作业上下文 |
-| ✨ 解答指南 | 读附件正文，生成思路引导式学习指南 |
-| 🌐 三语 | 中文 / English / Español，含日期格式与 AI 提示词 |
-| 🔤 自动翻译 | 邮件与作业内容自动译成界面语言 |
-| 🎨 个性化 | 昼夜三态、主色、字号、密度 |
+| 📮 **Mail** | Inbox / unread / starred / sent, search, read, reply & forward, mark-all-read |
+| 🎓 **Classroom** | Course → coursework → assignment, three levels deep; read attachment text in place |
+| 📋 **To-do** | Outstanding work grouped by due date, copy as a list |
+| 🗓 **Calendar** | Year / month / week / day views + agenda; write due dates into Apple Calendar |
+| 💬 **Ask** | Standalone AI chat, can attach an assignment as context |
+| ✨ **Study guide** | Reads attachments and writes a guided (not copy-paste) study guide |
+| 🌐 **Three languages** | 中文 / English / Español, including date formats and AI prompts |
+| 🔤 **Auto-translate** | Mail bodies and assignments translated into your UI language |
+| 🎨 **Personalization** | Light / dark / system, 6 accent colors + picker, text size, density |
 
-## 隐私
+## Privacy
 
-- **不收集任何信息**：所有数据只在本机流转
-- **不含任何账号**：应用里没有你的邮箱、密码或日历数据
-- **密钥自填**：只存本机 `~/.cherry-edge/manager/.state/settings.json`（权限 600）
-- 浏览器使用**独立的自动化配置目录**，不影响你日常用的那份
+- **Collects nothing.** All data stays on your machine.
+- **Ships with no accounts.** No email, password, or calendar data is included.
+- **Your key, your file.** Stored only in `~/.cherry-edge/manager/.state/settings.json` (mode 600).
+- The browser runs from an **isolated automation profile** — your everyday browser is untouched.
 
-## 平台差异
+## Platform matrix
 
-| 功能 | macOS | Windows |
-|---|---|---|
-| 原生窗口外壳 | ✅ | 浏览器应用窗口 |
-| 读写 Apple 日历 | ✅ | ❌ |
-| PDF / docx 抽取文字 | ✅ | ❌（Google 文档类与 txt/csv 可用） |
-| 一键升级 | ✅ | 手动覆盖 |
-| 静默运行（隐藏浏览器） | ✅ | ❌ |
+| Feature | macOS | Windows | Chromebook |
+|---|---|---|---|
+| Native window shell | ✅ | browser app window | browser tab |
+| Apple Calendar read/write | ✅ | ❌ | ❌ |
+| PDF / docx text extraction | ✅ | ❌ | ❌ |
+| One-click update | ✅ | manual overwrite | manual overwrite |
+| Silent mode (hidden browser) | ✅ | ❌ | ❌ |
+| Demo mode (no account) | ✅ | ✅ | ✅ |
 
-## 反馈
+## Feedback
 
-遇到问题请提 Issue，附上：系统版本、`诊断.bat` 的输出（Windows）或 `/tmp/moon-console.log`（macOS）。
+Open an Issue and include: your OS version, and the output of `诊断.bat` (Windows) or `/tmp/moon-console.log` (macOS).
 
-## 许可
+## License
 
-免费使用（Freeware）。**源码不公开**，保留所有权利。
-Copyright © 2026 Yankai Wu, Xiaoyanjs. 禁止反编译、再分发或商用。
+Free to use. **Source code is not public.** See [LICENSE.txt](LICENSE.txt).
+Copyright © 2026 Yankai Wu, Xiaoyanjs. Reverse engineering, redistribution or commercial use is not permitted.
